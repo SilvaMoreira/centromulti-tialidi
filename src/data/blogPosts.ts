@@ -83,7 +83,7 @@ Não. Elas se complementam — por isso o atendimento multidisciplinar faz tanta
 ## Agende uma avaliação pelo WhatsApp
 
 Quer saber se seu filho precisa de terapia ocupacional? [Fale agora com nossa equipe pelo WhatsApp](https://api.whatsapp.com/send/?phone=5579933005359&text=Ol%C3%A1%21+Gostaria+de+agendar+uma+avalia%C3%A7%C3%A3o+de+terapia+ocupacional+infantil.&type=phone_number&app_absent=0) e agende sem compromisso.
-    \`,
+    `,
     category: "Terapia Ocupacional",
     publishedAt: "2026-08-07",
     readTime: "7 min",
