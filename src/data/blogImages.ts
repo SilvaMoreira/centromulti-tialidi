@@ -11,6 +11,7 @@ const categoryImages: Record<string, string> = {
   "Autismo": autismoImg,
   "Psicopedagogia": psicopedagogiaImg,
   "Pedagogia": inclusaoImg,
+  "Terapia Ocupacional": psicopedagogiaImg,
 };
 
 const slugOverrides: Record<string, string> = {

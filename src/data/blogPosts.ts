@@ -10,8 +10,87 @@ export interface BlogPost {
   keywords: string[];
 }
 
-export const blogPosts: BlogPost[] = [
   {
+    id: "19",
+    slug: "terapia-ocupacional-infantil-aracaju",
+    title: "Terapia Ocupacional Infantil: O Que É e Para Que Serve (Guia Aracaju)",
+    excerpt: "Entenda o que é terapia ocupacional infantil, o que faz o terapeuta ocupacional, quando procurar e como funciona o atendimento em Aracaju e região.",
+    content: `
+## O que é terapia ocupacional infantil?
+
+A **terapia ocupacional infantil** é uma especialidade da saúde que ajuda a criança a desenvolver autonomia nas atividades do dia a dia: vestir-se, comer sozinha, escrever, brincar, se relacionar e participar da rotina escolar e familiar.
+
+Diferente do que muita gente imagina, "ocupacional" aqui não tem relação com trabalho: a "ocupação" da criança é brincar, aprender e conviver. É exatamente isso que a terapia trabalha, de forma lúdica e individualizada.
+
+## O que faz o terapeuta ocupacional infantil?
+
+O terapeuta ocupacional avalia e intervém em áreas essenciais do desenvolvimento:
+
+- **Coordenação motora fina e global** — segurar o lápis, abotoar, recortar, correr e equilibrar-se
+- **Integração sensorial** — crianças que se incomodam com sons, texturas, luzes ou etiquetas de roupa
+- **Autonomia nas AVDs** (atividades de vida diária) — banho, alimentação, higiene e vestuário
+- **Habilidades de brincar e socializar** — brincadeira simbólica, troca de turnos, regras
+- **Regulação e comportamento** — organização da rotina, tolerância à frustração
+- **Desempenho escolar** — postura, atenção na tarefa, escrita e organização do material
+
+## Para que serve a terapia ocupacional infantil?
+
+Ela serve para transformar dificuldades do cotidiano em conquistas concretas. Na prática, os objetivos são traçados junto com a família, como: "comer sozinho com talher", "tolerar o corte de cabelo", "escrever sem dor na mão" ou "brincar com colegas sem crises".
+
+## Quando procurar um terapeuta ocupacional para criança?
+
+Vale buscar avaliação quando a criança:
+
+- Tem **atraso motor** ou é considerada "desajeitada" para a idade
+- Apresenta **seletividade alimentar** intensa
+- Reage de forma exagerada (ou quase não reage) a **sons, toques e texturas**
+- Tem **dificuldade com o lápis**, tesoura e traçado
+- Depende dos pais para **tarefas simples** que colegas da mesma idade já fazem
+- Tem diagnóstico de **autismo (TEA), TDAH, atraso global do desenvolvimento** ou síndromes genéticas
+- Se desorganiza com **mudanças de rotina** e transições
+
+## Qual profissional faz terapia ocupacional infantil?
+
+O atendimento é feito por um **terapeuta ocupacional graduado e registrado no CREFITO**, com formação voltada à infância. No Centro Multidisciplinar Tia Lidi, esse profissional trabalha em conjunto com psicologia, fonoaudiologia, psicopedagogia e pedagogia — o que acelera resultados, porque todos seguem o mesmo plano terapêutico.
+
+## Como funciona o atendimento no Centro Tia Lidi
+
+1. **Entrevista inicial com a família** para entender rotina, queixas e histórico
+2. **Avaliação lúdica** da criança em diferentes áreas do desenvolvimento
+3. **Devolutiva com plano terapêutico** e metas claras e mensuráveis
+4. **Sessões semanais** em ambiente preparado e sensorialmente rico
+5. **Orientação aos pais e à escola**, porque o progresso acontece também fora da sala
+
+## Terapia ocupacional e autismo
+
+Para crianças com TEA, a terapia ocupacional é uma das intervenções mais recomendadas: atua na integração sensorial, na ampliação do repertório de brincadeiras, na autonomia e na redução de comportamentos que atrapalham a participação social. Veja também nosso artigo sobre [intervenção precoce no autismo em Aracaju](/blog/autismo-aracaju-intervencao-precoce).
+
+## Atendimento em Aracaju e região metropolitana
+
+Ficamos na R. Dep. Francisco Guedes Melo, 85 – Grageru, Aracaju-SE, atendendo famílias de Aracaju, Nossa Senhora do Socorro, Barra dos Coqueiros, São Cristóvão e Laranjeiras.
+
+## Perguntas frequentes
+
+### Com que idade pode começar?
+Desde os primeiros meses de vida, quando há sinais de atraso. Quanto mais cedo, melhor o prognóstico.
+
+### Quantas sessões são necessárias?
+Depende das metas. Em geral são sessões semanais, com reavaliação periódica junto à família.
+
+### Terapia ocupacional substitui fonoaudiologia ou psicologia?
+Não. Elas se complementam — por isso o atendimento multidisciplinar faz tanta diferença.
+
+## Agende uma avaliação pelo WhatsApp
+
+Quer saber se seu filho precisa de terapia ocupacional? [Fale agora com nossa equipe pelo WhatsApp](https://api.whatsapp.com/send/?phone=5579933005359&text=Ol%C3%A1%21+Gostaria+de+agendar+uma+avalia%C3%A7%C3%A3o+de+terapia+ocupacional+infantil.&type=phone_number&app_absent=0) e agende sem compromisso.
+    \`,
+    category: "Terapia Ocupacional",
+    publishedAt: "2026-08-07",
+    readTime: "7 min",
+    keywords: ["terapia ocupacional infantil", "o que é terapia ocupacional infantil", "para que serve terapia ocupacional infantil", "o que faz o terapeuta ocupacional", "terapeuta ocupacional criança", "terapia ocupacional infantil aracaju"]
+  },
+  {
+
     id: "18",
     slug: "psicologo-infantil-perto-de-mim-aracaju",
     title: "Psicólogo Infantil Perto de Mim em Aracaju: Onde Encontrar?",
