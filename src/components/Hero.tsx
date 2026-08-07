@@ -1,7 +1,16 @@
 import { Button } from "@/components/ui/button";
-import { Heart, ArrowRight } from "lucide-react";
+import { Heart, ArrowRight, MessageCircle } from "lucide-react";
 
 export const Hero = () => {
+  const openWhatsApp = () => {
+    window.open(
+      'https://api.whatsapp.com/send/?phone=5579933005359&text=' +
+        encodeURIComponent('Olá! Gostaria de agendar uma consulta.') +
+        '&type=phone_number&app_absent=0',
+      '_blank'
+    );
+  };
+
   const scrollToBooking = () => {
     document.getElementById('agendamento')?.scrollIntoView({ behavior: 'smooth' });
   };
@@ -29,19 +38,22 @@ export const Hero = () => {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
-            <Button 
-              variant="cta" 
-              size="lg" 
-              onClick={scrollToBooking}
-              className="group w-full sm:w-auto"
+            <button
+              onClick={openWhatsApp}
+              className="group w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#1ebe5d] active:bg-[#19a84f] text-white text-lg md:text-xl font-bold px-8 py-5 rounded-2xl shadow-xl transition-all sm:hover:scale-105"
             >
-              Agendar atendimento
+              <MessageCircle className="w-6 h-6 md:w-7 md:h-7" />
+              Agendar pelo WhatsApp
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-            </Button>
-            <Button variant="outline" size="lg" className="w-full sm:w-auto">
+            </button>
+            <Button variant="outline" size="lg" className="w-full sm:w-auto" onClick={scrollToBooking}>
               Conheça nossa equipe
             </Button>
           </div>
+
+          <p className="text-sm text-muted-foreground -mt-2">
+            Resposta rápida no WhatsApp · (79) 93300-5359
+          </p>
 
           <div className="pt-8 md:pt-12 grid grid-cols-3 gap-3 md:gap-6 max-w-3xl mx-auto">
             {[

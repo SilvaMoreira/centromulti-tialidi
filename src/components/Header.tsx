@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Menu } from "lucide-react";
+import { Menu, MessageCircle } from "lucide-react";
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import logoNovo from "@/assets/logo-novo.png";
@@ -14,6 +14,16 @@ export const Header = () => {
     { label: "Blog", href: "/blog" },
     { label: "Contato", href: "/#contato" },
   ];
+
+  const openWhatsApp = () => {
+    window.open(
+      'https://api.whatsapp.com/send/?phone=5579933005359&text=' +
+        encodeURIComponent('Olá! Gostaria de agendar uma consulta.') +
+        '&type=phone_number&app_absent=0',
+      '_blank'
+    );
+    setIsMenuOpen(false);
+  };
 
   const scrollToBooking = () => {
     document.getElementById('agendamento')?.scrollIntoView({ behavior: 'smooth' });
@@ -61,9 +71,13 @@ export const Header = () => {
 
           {/* CTA Button */}
           <div className="hidden md:block">
-            <Button variant="cta" onClick={scrollToBooking}>
-              Agendar consulta
-            </Button>
+            <button
+              onClick={openWhatsApp}
+              className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold px-5 py-2.5 rounded-xl shadow-md transition-all hover:scale-105"
+            >
+              <MessageCircle className="w-5 h-5" />
+              WhatsApp
+            </button>
           </div>
 
           {/* Mobile Menu Button */}
@@ -101,9 +115,13 @@ export const Header = () => {
                   </a>
                 )
               ))}
-              <Button variant="cta" onClick={scrollToBooking} className="mt-2">
-                Agendar consulta
-              </Button>
+              <button
+                onClick={openWhatsApp}
+                className="mt-2 inline-flex items-center justify-center gap-2 bg-[#25D366] active:bg-[#19a84f] text-white font-bold px-5 py-3 rounded-xl shadow-md"
+              >
+                <MessageCircle className="w-5 h-5" />
+                Agendar pelo WhatsApp
+              </button>
             </nav>
           </div>
         )}
