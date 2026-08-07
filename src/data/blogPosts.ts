@@ -10,6 +10,7 @@ export interface BlogPost {
   keywords: string[];
 }
 
+export const blogPosts: BlogPost[] = [
   {
     id: "19",
     slug: "terapia-ocupacional-infantil-aracaju",
