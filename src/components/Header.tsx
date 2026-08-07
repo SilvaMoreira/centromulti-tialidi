@@ -23,15 +23,15 @@ export const Header = () => {
   return (
     <header className="sticky top-0 z-50 w-full bg-background/95 backdrop-blur-sm border-b border-border shadow-sm">
       <div className="container mx-auto max-w-6xl px-4">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3 hover:opacity-80 transition-opacity">
             <img 
               src={logoNovo} 
               alt="Centro Multidisciplinar Tia Lidi" 
-              className="h-12 w-auto bg-white p-2 rounded-lg"
+              className="h-10 md:h-12 w-auto bg-white p-1.5 md:p-2 rounded-lg"
             />
-            <span className="font-heading text-xl md:text-2xl font-semibold text-foreground">
+            <span className="font-heading text-sm sm:text-lg md:text-2xl font-semibold text-foreground leading-tight">
               Centro Multidisciplinar<br />Tia Lidi
             </span>
           </Link>
