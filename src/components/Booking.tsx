@@ -18,7 +18,7 @@ export const Booking = () => {
     <section id="agendamento" className="py-14 md:py-24 px-4 bg-gradient-subtle">
       <div className="container mx-auto max-w-3xl text-center">
         <h2 className="font-heading text-2xl sm:text-3xl md:text-5xl font-bold mb-4 text-foreground">
-          Venha nos conhecer! 💛
+          Vamos cuidar do desenvolvimento do seu filho juntos? 💛
         </h2>
         <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto mb-8">
           Fale agora com nossa equipe pelo WhatsApp e agende uma visita sem compromisso.
