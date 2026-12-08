@@ -2,7 +2,7 @@ import { MessageCircle, Brain, Mic, BookOpen, Users, Heart, MapPin } from "lucid
 import { useNavigate } from "react-router-dom";
 
 const WHATSAPP_URL =
-  "https://api.whatsapp.com/send/?phone=5579933005359&text=Ol%C3%A1%21+Gostaria+de+agendar+uma+consulta.&type=phone_number&app_absent=0";
+  "https://api.whatsapp.com/send/?phone=5579933005359&text=Ol%C3%A1%21+Vim+pelo+site+e+gostaria+de+marcar+uma+consulta.&type=phone_number&app_absent=0";
 
 const services = [
   {

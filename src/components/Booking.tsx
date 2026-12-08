@@ -2,7 +2,7 @@ import { MessageCircle, Clock, ShieldCheck, HeartHandshake } from "lucide-react"
 
 const WHATSAPP_URL =
   "https://api.whatsapp.com/send/?phone=5579933005359&text=" +
-  encodeURIComponent("Olá! Gostaria de agendar uma visita ao Centro Tia Lidi.") +
+  encodeURIComponent("Olá! Vim pelo site e gostaria de marcar uma consulta.") +
   "&type=phone_number&app_absent=0";
 
 const perks = [

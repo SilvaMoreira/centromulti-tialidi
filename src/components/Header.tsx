@@ -18,7 +18,7 @@ export const Header = () => {
   const openWhatsApp = () => {
     window.open(
       'https://api.whatsapp.com/send/?phone=5579933005359&text=' +
-        encodeURIComponent('Olá! Gostaria de agendar uma consulta.') +
+        encodeURIComponent('Olá! Vim pelo site e gostaria de marcar uma consulta.') +
         '&type=phone_number&app_absent=0',
       '_blank'
     );

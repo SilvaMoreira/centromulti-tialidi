@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 
 export const WhatsAppButton = () => {
   const whatsappNumber = "5579933005359";
-  const message = "Olá! Gostaria de agendar uma consulta.";
+  const message = "Olá! Vim pelo site e gostaria de marcar uma consulta.";
 
   const handleClick = () => {
     window.open(

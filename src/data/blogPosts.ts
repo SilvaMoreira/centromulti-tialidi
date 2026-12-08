@@ -83,7 +83,7 @@ Não. Elas se complementam — por isso o atendimento multidisciplinar faz tanta
 
 ## Agende uma avaliação pelo WhatsApp
 
-Quer saber se seu filho precisa de terapia ocupacional? [Fale agora com nossa equipe pelo WhatsApp](https://api.whatsapp.com/send/?phone=5579933005359&text=Ol%C3%A1%21+Gostaria+de+agendar+uma+avalia%C3%A7%C3%A3o+de+terapia+ocupacional+infantil.&type=phone_number&app_absent=0) e agende sem compromisso.
+Quer saber se seu filho precisa de terapia ocupacional? [Fale agora com nossa equipe pelo WhatsApp](https://api.whatsapp.com/send/?phone=5579933005359&text=Ol%C3%A1%21+Vim+pelo+site+e+gostaria+de+marcar+uma+consulta+de+terapia+ocupacional+infantil.&type=phone_number&app_absent=0) e agende sem compromisso.
     `,
     category: "Terapia Ocupacional",
     publishedAt: "2026-08-07",
@@ -140,7 +140,7 @@ Nosso centro fica na R. Dep. Francisco Guedes Melo, 85 – Grageru, Aracaju-SE. 
 
 ## Agende pelo WhatsApp
 
-Encontre o psicólogo infantil ideal para seu filho. [Agende agora pelo WhatsApp](https://api.whatsapp.com/send/?phone=5579933005359&text=Ol%C3%A1%21+Gostaria+de+agendar+uma+consulta+com+psic%C3%B3logo+infantil.&type=phone_number&app_absent=0) e garanta o melhor cuidado para seu pequeno.
+Encontre o psicólogo infantil ideal para seu filho. [Agende agora pelo WhatsApp](https://api.whatsapp.com/send/?phone=5579933005359&text=Ol%C3%A1%21+Vim+pelo+site+e+gostaria+de+marcar+uma+consulta+com+psic%C3%B3logo+infantil.&type=phone_number&app_absent=0) e garanta o melhor cuidado para seu pequeno.
     `,
     category: "Psicologia",
     publishedAt: "2025-04-05",
@@ -200,7 +200,7 @@ No Centro Multidisciplinar Tia Lidi no Grageru, nossa fonoaudióloga é especial
 
 ## Não espere mais
 
-Quanto mais cedo iniciar a estimulação, melhores os resultados. [Agende pelo WhatsApp](https://api.whatsapp.com/send/?phone=5579933005359&text=Ol%C3%A1%21+Meu+filho+tem+atraso+na+fala+e+gostaria+de+agendar+uma+avalia%C3%A7%C3%A3o.&type=phone_number&app_absent=0).
+Quanto mais cedo iniciar a estimulação, melhores os resultados. [Agende pelo WhatsApp](https://api.whatsapp.com/send/?phone=5579933005359&text=Ol%C3%A1%21+Vim+pelo+site.+Meu+filho+tem+atraso+na+fala+e+gostaria+de+marcar+uma+consulta.&type=phone_number&app_absent=0).
     `,
     category: "Fonoaudiologia",
     publishedAt: "2025-03-29",
@@ -258,7 +258,7 @@ O Centro Multidisciplinar Tia Lidi no Grageru oferece avaliação completa para 
 
 ## Agende uma avaliação
 
-A intervenção antes dos 3 anos tem os melhores resultados. [Entre em contato pelo WhatsApp](https://api.whatsapp.com/send/?phone=5579933005359&text=Ol%C3%A1%21+Gostaria+de+agendar+uma+avalia%C3%A7%C3%A3o+para+autismo.&type=phone_number&app_absent=0).
+A intervenção antes dos 3 anos tem os melhores resultados. [Entre em contato pelo WhatsApp](https://api.whatsapp.com/send/?phone=5579933005359&text=Ol%C3%A1%21+Vim+pelo+site+e+gostaria+de+marcar+uma+consulta+para+autismo.&type=phone_number&app_absent=0).
     `,
     category: "Autismo",
     publishedAt: "2025-03-22",
@@ -320,7 +320,7 @@ O Centro Multidisciplinar Tia Lidi no Grageru oferece abordagem comportamental i
 
 ## Agende uma avaliação
 
-Descubra como a abordagem comportamental pode ajudar seu filho. [Fale conosco pelo WhatsApp](https://api.whatsapp.com/send/?phone=5579933005359&text=Ol%C3%A1%21+Gostaria+de+saber+mais+sobre+terapia+para+autismo.&type=phone_number&app_absent=0).
+Descubra como a abordagem comportamental pode ajudar seu filho. [Fale conosco pelo WhatsApp](https://api.whatsapp.com/send/?phone=5579933005359&text=Ol%C3%A1%21+Vim+pelo+site+e+gostaria+de+saber+mais+sobre+terapia+para+autismo.&type=phone_number&app_absent=0).
     `,
     category: "Autismo",
     publishedAt: "2025-03-15",
@@ -388,7 +388,7 @@ No Centro Multidisciplinar Tia Lidi no Grageru, nossa psicopedagoga avalia e tra
 
 ## Agende uma avaliação
 
-Não espere a dificuldade se agravar. [Agende pelo WhatsApp](https://api.whatsapp.com/send/?phone=5579933005359&text=Ol%C3%A1%21+Meu+filho+tem+dificuldade+de+leitura+e+escrita.&type=phone_number&app_absent=0).
+Não espere a dificuldade se agravar. [Agende pelo WhatsApp](https://api.whatsapp.com/send/?phone=5579933005359&text=Ol%C3%A1%21+Vim+pelo+site.+Meu+filho+tem+dificuldade+de+leitura+e+escrita+e+gostaria+de+marcar+uma+consulta.&type=phone_number&app_absent=0).
     `,
     category: "Psicopedagogia",
     publishedAt: "2025-03-08",
@@ -452,7 +452,7 @@ No Centro Multidisciplinar Tia Lidi, nossa psicóloga utiliza técnicas especial
 
 ## Agende uma consulta
 
-Ajude seu filho a lidar melhor com as emoções. [Fale conosco pelo WhatsApp](https://api.whatsapp.com/send/?phone=5579933005359&text=Ol%C3%A1%21+Gostaria+de+agendar+uma+consulta+de+psicologia+infantil.&type=phone_number&app_absent=0).
+Ajude seu filho a lidar melhor com as emoções. [Fale conosco pelo WhatsApp](https://api.whatsapp.com/send/?phone=5579933005359&text=Ol%C3%A1%21+Vim+pelo+site+e+gostaria+de+marcar+uma+consulta+de+psicologia+infantil.&type=phone_number&app_absent=0).
     `,
     category: "Psicologia",
     publishedAt: "2025-03-01",
