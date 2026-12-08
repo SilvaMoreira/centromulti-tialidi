@@ -11,7 +11,7 @@ interface SEOHeadProps {
   jsonLd?: Record<string, unknown>;
 }
 
-const BASE_URL = "https://centromulti-tialidi.lovable.app";
+const BASE_URL = "https://centromulti-tialidi.com.br";
 
 export const SEOHead = ({
   title,
