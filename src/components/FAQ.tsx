@@ -43,6 +43,24 @@ const faqs = [
       "Sim! Oferecemos avaliação e acompanhamento multidisciplinar para crianças com TDAH em Aracaju. Nossa equipe trabalha de forma integrada para auxiliar no desenvolvimento acadêmico, emocional e social.",
     link: "/blog/tdah-criancas-aracaju-diagnostico-tratamento",
   },
+  {
+    question: "Qual a diferença entre psicologia infantil e psicopedagogia?",
+    answer:
+      "A psicologia infantil cuida das emoções, do comportamento e das relações da criança. A psicopedagogia foca na forma como a criança aprende e nas dificuldades de leitura, escrita, atenção e matemática. No Centro Tia Lidi, as duas áreas trabalham juntas com a fonoaudiologia.",
+    link: "/blog/psicologia-infantil-aracaju-desenvolvimento-emocional",
+  },
+  {
+    question: "Quais cidades o Centro Tia Lidi atende?",
+    answer:
+      "Ficamos no bairro Grageru, em Aracaju-SE, e recebemos famílias de toda a região metropolitana: Nossa Senhora do Socorro, Barra dos Coqueiros, São Cristóvão e Laranjeiras.",
+    link: "/#contato",
+  },
+  {
+    question: "Qual o horário de funcionamento e como agendar?",
+    answer:
+      "Funcionamos de segunda a sexta, das 7h às 18h, na R. Dep. Francisco Guedes Melo, 85 - Grageru, Aracaju-SE. O agendamento é feito pelo WhatsApp (79) 93300-5359.",
+    link: "/#contato",
+  },
 ];
 
 export const FAQ = () => {

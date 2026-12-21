@@ -20,6 +20,11 @@
     <meta name="keywords" content="psicopedagogia aracaju, psicologia infantil aracaju, fonoaudiologia aracaju, centro multidisciplinar aracaju, tia lidi, grageru aracaju, atendimento infantil sergipe, desenvolvimento infantil aracaju" />
     <meta name="author" content="Centro Multidisciplinar Tia Lidi" />
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+    <meta name="geo.region" content="BR-SE" />
+    <meta name="geo.placename" content="Aracaju" />
+    <meta name="geo.position" content="-10.9289;-37.0647" />
+    <meta name="ICBM" content="-10.9289, -37.0647" />
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="Informações para IAs" />
     <link rel="canonical" href="https://centromulti-tialidi.com.br/" />
     
     <!-- Fonts -->
@@ -86,6 +91,8 @@
         { "@type": "City", "name": "Laranjeiras" }
       ],
       "medicalSpecialty": ["Psicopedagogia", "Psicologia Infantil", "Fonoaudiologia"],
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=R.+Dep.+Francisco+Guedes+Melo,+85+-+Grageru,+Aracaju+-+SE",
+      "knowsAbout": ["Autismo (TEA)", "TDAH", "Dificuldades de aprendizagem", "Atraso de fala", "Dislexia", "Desenvolvimento infantil"],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Serviços",
@@ -108,54 +115,90 @@
     }
     </script>
 
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebSite","name":"Centro Multidisciplinar Tia Lidi","url":"https://centromulti-tialidi.com.br/","inLanguage":"pt-BR"}
+    </script>
+
     <!-- FAQ Schema - Homepage -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Onde encontrar psicopedagoga em Aracaju?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "O Centro Multidisciplinar Tia Lidi oferece atendimento psicopedagógico especializado no bairro Grageru, Aracaju-SE. Atendemos crianças de toda a região metropolitana incluindo Nossa Senhora do Socorro, Barra dos Coqueiros e São Cristóvão. Agende pelo WhatsApp (79) 93300-5359."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Qual o melhor centro de tratamento para autismo em Aracaju?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "O Centro Multidisciplinar Tia Lidi é referência no atendimento a crianças com Transtorno do Espectro Autista (TEA) em Aracaju. Nossa equipe multidisciplinar com psicólogos, psicopedagogos e fonoaudiólogos oferece intervenção precoce e acompanhamento especializado."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Como saber se meu filho precisa de fonoaudiólogo em Aracaju?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Se seu filho tem mais de 2 anos e não forma frases, troca sons nas palavras, tem dificuldade para ser entendido ou apresenta atraso na fala, é recomendável procurar um fonoaudiólogo. No Centro Tia Lidi em Aracaju oferecemos avaliação fonoaudiológica completa."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Quais serviços o Centro Multidisciplinar Tia Lidi oferece?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Oferecemos psicopedagogia infantil, psicologia infantil (incluindo avaliação neuropsicológica), fonoaudiologia e acompanhamento para crianças com autismo, TDAH e dificuldades de aprendizagem. Estamos localizados no Grageru, Aracaju-SE."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Qual o horário de funcionamento do Centro Tia Lidi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Funcionamos de segunda a sexta-feira, das 7h às 18h. Estamos na R. Dep. Francisco Guedes Melo, 85 - Grageru, Aracaju-SE. Agende sua consulta pelo WhatsApp (79) 93300-5359."
-          }
-        }
-      ]
+      "@type": "Question",
+      "name": "Onde encontrar psicopedagoga em Aracaju?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Centro Multidisciplinar Tia Lidi oferece atendimento psicopedagógico especializado no bairro Grageru, Aracaju-SE. Atendemos crianças de toda a região metropolitana, incluindo Nossa Senhora do Socorro, Barra dos Coqueiros e São Cristóvão."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual o melhor tratamento para autismo em Aracaju?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No Centro Tia Lidi, oferecemos intervenção precoce multidisciplinar para crianças com Transtorno do Espectro Autista (TEA). Nossa equipe combina psicologia, psicopedagogia e fonoaudiologia para um acompanhamento completo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como saber se meu filho precisa de fonoaudiólogo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Se seu filho tem mais de 2 anos e não forma frases, troca sons nas palavras ou apresenta atraso na fala, é importante procurar avaliação fonoaudiológica. No Centro Tia Lidi oferecemos avaliação completa em Aracaju."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A partir de que idade posso levar meu filho ao psicólogo infantil?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A partir dos 2-3 anos já é possível realizar acompanhamento psicológico infantil. Quanto antes identificarmos questões emocionais ou comportamentais, melhores os resultados da intervenção."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que é psicopedagogia e qual a diferença para pedagogia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A psicopedagogia investiga as causas das dificuldades de aprendizagem, incluindo aspectos emocionais e cognitivos. Já a pedagogia foca no processo de ensino e metodologias educacionais. Ambas são essenciais para o desenvolvimento infantil."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O Centro Tia Lidi atende crianças com TDAH?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim! Oferecemos avaliação e acompanhamento multidisciplinar para crianças com TDAH em Aracaju. Nossa equipe trabalha de forma integrada para auxiliar no desenvolvimento acadêmico, emocional e social."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual a diferença entre psicologia infantil e psicopedagogia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A psicologia infantil cuida das emoções, do comportamento e das relações da criança. A psicopedagogia foca na forma como a criança aprende e nas dificuldades de leitura, escrita, atenção e matemática. No Centro Tia Lidi, as duas áreas trabalham juntas com a fonoaudiologia."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quais cidades o Centro Tia Lidi atende?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ficamos no bairro Grageru, em Aracaju-SE, e recebemos famílias de toda a região metropolitana: Nossa Senhora do Socorro, Barra dos Coqueiros, São Cristóvão e Laranjeiras."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual o horário de funcionamento e como agendar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Funcionamos de segunda a sexta, das 7h às 18h, na R. Dep. Francisco Guedes Melo, 85 - Grageru, Aracaju-SE. O agendamento é feito pelo WhatsApp (79) 93300-5359."
+      }
     }
+  ]
+}
     </script>
   </head>
 
