@@ -18,11 +18,22 @@ export const Booking = () => {
     <section id="agendamento" className="py-14 md:py-24 px-4 bg-gradient-subtle">
       <div className="container mx-auto max-w-3xl px-0 text-center">
         <h2 className="font-heading text-2xl sm:text-3xl md:text-5xl font-bold mb-4 text-foreground">
-          Vamos cuidar do desenvolvimento do seu filho juntos? 💛
+          Você não precisa enfrentar essas dúvidas sozinho. 💛
         </h2>
         <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto mb-8">
-          Fale agora com nossa equipe pelo WhatsApp e agende uma visita sem compromisso.
+          Dificuldades para aprender, se adaptar à escola ou expressar emoções merecem atenção e acolhimento. Vamos conversar sobre o que você tem observado no seu filho?
         </p>
+
+        <div className="mb-8 rounded-2xl bg-card p-5 sm:p-6 text-left shadow-soft">
+          <h3 className="font-heading text-lg font-semibold text-foreground mb-3">
+            Antes de agendar, tire suas dúvidas pelo WhatsApp
+          </h3>
+          <ul className="space-y-3 text-sm sm:text-base text-muted-foreground list-disc pl-5">
+            <li>Conte o que está preocupando você na rotina ou na escola.</li>
+            <li>Pergunte como funciona a primeira consulta e quais são os valores.</li>
+            <li>Consulte os horários disponíveis e escolha o melhor para sua família.</li>
+          </ul>
+        </div>
 
         <button
           onClick={openWhatsApp}

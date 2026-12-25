@@ -61,13 +61,13 @@ const Agende = () => {
           </span>
 
           <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl lg:text-[3.4rem] font-extrabold text-foreground leading-tight">
-            Seu filho merece um cuidado que transforma.{" "}
-            <span className="text-primary-foreground">Agende pelo WhatsApp.</span>
+            Seu filho está com dificuldades na escola?{" "}
+            <span className="text-foreground">Entenda como podemos ajudar.</span>
           </h1>
 
           <p className="text-base sm:text-lg md:text-xl text-muted-foreground max-w-xl mx-auto leading-relaxed">
-            Atendimento infantil especializado em Psicologia, Fonoaudiologia e
-            Psicopedagogia em Aracaju.
+            Nesta volta às aulas, acolha as dificuldades e apoie o desenvolvimento
+            do seu filho. Psicologia infantil, Fonoaudiologia e Psicopedagogia em Aracaju.
           </p>
 
           <button
@@ -79,7 +79,7 @@ const Agende = () => {
           </button>
 
           <p className="text-xs sm:text-sm text-muted-foreground">
-            Resposta rápida · Sem compromisso · Atendimento humanizado
+            Tire suas dúvidas antes de agendar · Atendimento humanizado
           </p>
         </div>
       </section>
@@ -135,10 +135,12 @@ const Agende = () => {
       <section className="px-4 py-14 md:py-16 bg-secondary/20">
         <div className="max-w-xl mx-auto text-center space-y-6">
           <h2 className="font-heading text-xl md:text-2xl font-bold text-foreground">
-            Vamos cuidar do desenvolvimento do seu filho juntos?
+            O primeiro passo pode ser uma conversa.
           </h2>
           <p className="text-muted-foreground">
-            Fale com nossa equipe agora mesmo pelo WhatsApp. É rápido e sem compromisso.
+            Conte o que você tem observado no seu filho. Pelo WhatsApp, você pode
+            perguntar como funciona a primeira consulta, esclarecer valores e consultar
+            horários disponíveis antes de agendar.
           </p>
           <button
             onClick={handleWhatsApp}

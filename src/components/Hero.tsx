@@ -23,18 +23,18 @@ export const Hero = () => {
         <div className="text-center space-y-6 md:space-y-8 animate-fade-in">
           <div className="inline-flex items-center gap-2 bg-coral/20 text-coral-foreground px-4 sm:px-6 py-2 rounded-full text-xs sm:text-sm font-medium animate-scale-in">
             <Heart className="w-4 h-4 fill-coral" />
-            <span>Atendimento com amor e propósito</span>
+            <span>Volta às aulas com acolhimento</span>
           </div>
 
           <h1 className="font-heading text-[1.75rem] min-[390px]:text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-bold leading-tight text-foreground">
-            Seu filho merece um cuidado que transforma.<br />
+            Seu filho está com dificuldades na escola?<br />
             <span className="bg-gradient-to-r from-primary via-coral to-accent bg-clip-text text-transparent">
-              Agende pelo WhatsApp.
+              Entenda como podemos ajudar.
             </span>
           </h1>
 
           <p className="text-base md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            Especialistas em psicopedagogia, psicologia infantil e fonoaudiologia trabalhando juntos pelo melhor desenvolvimento do seu filho.
+            Aprender, se comunicar e lidar com as emoções faz parte do desenvolvimento infantil. Nesta volta às aulas, conte com nossa equipe de psicopedagogia, psicologia infantil e fonoaudiologia em Aracaju.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
@@ -52,7 +52,7 @@ export const Hero = () => {
           </div>
 
           <p className="text-sm text-muted-foreground -mt-2">
-            Resposta rápida no WhatsApp · (79) 93300-5359
+            Tem dúvidas sobre qual atendimento procurar? Converse com nossa equipe pelo WhatsApp · (79) 93300-5359
           </p>
 
           <div className="pt-8 md:pt-12 grid grid-cols-3 gap-3 md:gap-6 max-w-3xl mx-auto">
