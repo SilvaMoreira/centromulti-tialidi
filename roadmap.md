@@ -5,3 +5,5 @@
 - [x] Melhorar SEO e GEO (FAQ ampliado, dados estruturados, llms.txt)
 
 - [x] Ajustar layout para celular e conferir página inicial, blog e agendamento
+
+- [x] Criar artigo de volta às aulas com foco em pais de Aracaju e região, palavras-chave e convite pelo WhatsApp
