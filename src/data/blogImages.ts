@@ -15,6 +15,7 @@ const categoryImages: Record<string, string> = {
 };
 
 const slugOverrides: Record<string, string> = {
+  "crianca-nao-quer-ir-escola-aracaju": ansiedadeImg,
   "ansiedade-infantil-aracaju-tratamento": ansiedadeImg,
   "autismo-escola-inclusao-aracaju": inclusaoImg,
 };

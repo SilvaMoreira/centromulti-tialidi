@@ -7,3 +7,5 @@
 - [x] Ajustar layout para celular e conferir página inicial, blog e agendamento
 
 - [x] Criar artigo de volta às aulas com foco em pais de Aracaju e região, palavras-chave e convite pelo WhatsApp
+
+- [x] Acrescentar três matérias sobre rotina e sono, tarefa de casa e recusa escolar, com foco local e WhatsApp
