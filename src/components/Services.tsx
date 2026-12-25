@@ -42,18 +42,18 @@ export const Services = () => {
   ];
 
   return (
-    <section id="especialidades" className="py-24 px-4 bg-background">
-      <div className="container mx-auto max-w-6xl">
-        <div className="text-center mb-16 animate-fade-in">
-          <h2 className="font-heading text-3xl md:text-5xl font-bold mb-4 text-foreground">
+    <section id="especialidades" className="py-12 md:py-24 px-4 bg-background">
+      <div className="container mx-auto max-w-6xl px-0">
+        <div className="text-center mb-8 md:mb-16 animate-fade-in">
+          <h2 className="font-heading text-2xl sm:text-3xl md:text-5xl font-bold mb-4 text-foreground">
             Nossas Especialidades
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
             Atendimento integrado e personalizado para o desenvolvimento completo da criança
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid lg:grid-cols-3 gap-6 md:gap-8">
           {services.map((service, index) => (
             <Card 
               key={index}
@@ -62,7 +62,7 @@ export const Services = () => {
             >
               <div className={`h-2 bg-gradient-to-r ${service.color}`}></div>
               
-              <div className="p-8">
+              <div className="p-5 sm:p-8">
                 <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${service.color} flex items-center justify-center mb-6 group-hover:scale-110 transition-smooth`}>
                   <service.icon className="w-8 h-8 text-background" strokeWidth={2} />
                 </div>
@@ -81,7 +81,7 @@ export const Services = () => {
                   </div>
                   {service.features.map((feature, idx) => (
                     <div key={idx} className="flex items-start gap-2">
-                      <div className="w-1.5 h-1.5 rounded-full bg-primary mt-2"></div>
+                      <div className="w-1.5 h-1.5 shrink-0 rounded-full bg-primary mt-2"></div>
                       <span className="text-sm text-muted-foreground leading-relaxed">
                         {feature}
                       </span>
@@ -93,8 +93,8 @@ export const Services = () => {
           ))}
         </div>
 
-        <div className="mt-16 text-center">
-          <Card className="inline-block p-8 bg-gradient-to-br from-coral/10 to-primary/10 border-none shadow-soft">
+        <div className="mt-8 md:mt-16 text-center">
+          <Card className="inline-block p-5 sm:p-8 bg-gradient-to-br from-coral/10 to-primary/10 border-none shadow-soft">
             <p className="text-lg text-foreground font-medium mb-2">
               💛 Atendimento integrado para resultados mais efetivos
             </p>

@@ -17,10 +17,10 @@ export const WhatsAppButton = () => {
       {/* Barra fixa no mobile */}
       <button
         onClick={handleClick}
-        className="md:hidden fixed bottom-0 inset-x-0 z-50 flex items-center justify-center gap-3 bg-[#25D366] active:bg-[#19a84f] text-white text-lg font-bold py-4 shadow-2xl animate-pulse"
+        className="md:hidden fixed bottom-0 inset-x-0 z-50 flex items-center justify-center gap-3 bg-[#25D366] active:bg-[#19a84f] text-white text-base sm:text-lg font-bold px-4 pt-4 pb-[calc(1rem+env(safe-area-inset-bottom))] shadow-2xl"
         aria-label="Falar no WhatsApp"
       >
-        <MessageCircle className="w-6 h-6" />
+        <MessageCircle className="w-6 h-6 shrink-0" />
         Agendar pelo WhatsApp
       </button>
 

@@ -11,7 +11,7 @@ const Blog = () => {
   const categories = [...new Set(blogPosts.map(post => post.category))];
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen mobile-whatsapp-space">
       <SEOHead
         title="Blog - Dicas sobre Desenvolvimento Infantil"
         description="Artigos e dicas sobre psicopedagogia, psicologia infantil, fonoaudiologia e autismo em Aracaju, Sergipe. Conteúdo especializado para famílias."
@@ -20,11 +20,11 @@ const Blog = () => {
       />
       <Header />
       
-      <main className="pt-24 pb-16">
+      <main className="pt-6 md:pt-12 pb-12 md:pb-16">
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-primary/10 via-accent/5 to-secondary/10 py-16">
           <div className="container mx-auto px-4 text-center">
-            <h1 className="font-nunito text-4xl md:text-5xl font-bold text-foreground mb-4">
+            <h1 className="font-nunito text-3xl md:text-5xl font-bold text-foreground mb-4">
               Blog Tia Lidi
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
@@ -84,7 +84,7 @@ const Blog = () => {
                       {post.excerpt}
                     </p>
                     
-                    <div className="flex items-center gap-4 text-xs text-muted-foreground mb-4">
+                    <div className="flex flex-wrap items-center gap-3 text-xs text-muted-foreground mb-4">
                       <span className="flex items-center gap-1">
                         <Calendar className="w-3 h-3" />
                         {new Date(post.publishedAt).toLocaleDateString('pt-BR')}

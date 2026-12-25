@@ -36,7 +36,7 @@ const BlogPost = () => {
   };
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen mobile-whatsapp-space">
       <SEOHead
         title={post.title}
         description={post.excerpt}
@@ -48,7 +48,7 @@ const BlogPost = () => {
       />
       <Header />
       
-      <main className="pt-24 pb-16">
+      <main className="pt-6 md:pt-12 pb-12 md:pb-16">
         {/* Article Header */}
         <section className="bg-gradient-to-br from-primary/10 via-accent/5 to-secondary/10 py-12">
           <div className="container mx-auto px-4">
@@ -103,7 +103,7 @@ const BlogPost = () => {
           <div className="container mx-auto px-4">
             <div className="max-w-3xl mx-auto">
               <div 
-                className="prose prose-lg max-w-none
+                className="prose prose-base sm:prose-lg max-w-none break-words
                   prose-headings:font-nunito prose-headings:text-foreground
                   prose-h2:text-2xl prose-h2:font-bold prose-h2:mt-8 prose-h2:mb-4
                   prose-h3:text-xl prose-h3:font-semibold prose-h3:mt-6 prose-h3:mb-3
@@ -135,7 +135,7 @@ const BlogPost = () => {
                   {post.keywords.map((keyword) => (
                     <span
                       key={keyword}
-                      className="flex items-center gap-1 px-3 py-1 bg-muted rounded-full text-sm text-muted-foreground"
+                      className="flex max-w-full items-center gap-1 px-3 py-1 break-words bg-muted rounded-full text-sm text-muted-foreground"
                     >
                       <Tag className="w-3 h-3" />
                       {keyword}
@@ -145,7 +145,7 @@ const BlogPost = () => {
               </div>
 
               {/* CTA */}
-              <div className="mt-12 p-8 bg-gradient-to-br from-primary/10 via-accent/5 to-secondary/10 rounded-2xl text-center">
+              <div className="mt-12 p-5 sm:p-8 bg-gradient-to-br from-primary/10 via-accent/5 to-secondary/10 rounded-2xl text-center">
                 <h3 className="font-nunito text-2xl font-bold text-foreground mb-4">
                   Precisa de Ajuda Profissional?
                 </h3>

@@ -72,7 +72,7 @@ const Agende = () => {
 
           <button
             onClick={handleWhatsApp}
-            className="inline-flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#1ebe5d] active:bg-[#19a84f] text-white text-lg sm:text-xl md:text-2xl font-bold px-8 sm:px-12 py-4 sm:py-5 md:px-14 md:py-6 rounded-2xl shadow-xl hover:shadow-2xl transition-all hover:scale-105 active:scale-100"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 sm:gap-3 bg-[#25D366] hover:bg-[#1ebe5d] active:bg-[#19a84f] text-white text-base sm:text-xl md:text-2xl font-bold px-4 sm:px-12 py-4 sm:py-5 md:px-14 md:py-6 rounded-2xl shadow-xl hover:shadow-2xl transition-all hover:scale-105 active:scale-100"
           >
             <span className="text-2xl md:text-3xl">💬</span>
             Agendar pelo WhatsApp
@@ -142,7 +142,7 @@ const Agende = () => {
           </p>
           <button
             onClick={handleWhatsApp}
-            className="inline-flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#1ebe5d] active:bg-[#19a84f] text-white text-lg md:text-xl font-bold px-10 py-5 rounded-2xl shadow-xl hover:shadow-2xl transition-all hover:scale-105 active:scale-100"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 sm:gap-3 bg-[#25D366] hover:bg-[#1ebe5d] active:bg-[#19a84f] text-white text-base md:text-xl font-bold px-4 sm:px-10 py-5 rounded-2xl shadow-xl hover:shadow-2xl transition-all hover:scale-105 active:scale-100"
           >
             <MessageCircle className="w-7 h-7" />
             Falar no WhatsApp agora

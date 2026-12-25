@@ -4,18 +4,18 @@ import tiaLidiHistoria from "@/assets/tia-lidi-historia.png";
 
 export const About = () => {
   return (
-    <section id="sobre" className="py-24 px-4 bg-gradient-subtle">
-      <div className="container mx-auto max-w-6xl">
-        <div className="text-center mb-16 animate-fade-in">
-          <h2 className="font-heading text-3xl md:text-5xl font-bold mb-4 text-foreground">
+    <section id="sobre" className="py-12 md:py-24 px-4 bg-gradient-subtle">
+      <div className="container mx-auto max-w-6xl px-0">
+        <div className="text-center mb-8 md:mb-16 animate-fade-in">
+          <h2 className="font-heading text-2xl sm:text-3xl md:text-5xl font-bold mb-4 text-foreground">
             Sobre o Centro Tia Lidi
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
             Há mais de uma década, cuidamos do desenvolvimento infantil com uma abordagem multidisciplinar e humanizada.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8 mb-16">
+        <div className="grid lg:grid-cols-3 gap-6 md:gap-6 md:gap-8 mb-8 md:mb-16">
           {[
             {
               icon: Heart,
@@ -35,7 +35,7 @@ export const About = () => {
           ].map((item, index) => (
             <Card 
               key={index}
-              className="p-8 bg-card hover:shadow-lg transition-smooth hover:-translate-y-1 animate-slide-up border-none shadow-soft"
+              className="p-5 sm:p-8 bg-card hover:shadow-lg transition-smooth hover:-translate-y-1 animate-slide-up border-none shadow-soft"
               style={{ animationDelay: `${index * 100}ms` }}
             >
               <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-primary to-accent flex items-center justify-center mb-6">
@@ -51,9 +51,9 @@ export const About = () => {
           ))}
         </div>
 
-        <Card className="p-8 md:p-12 bg-gradient-to-br from-primary/10 to-accent/10 border-none shadow-soft">
+        <Card className="p-5 sm:p-8 md:p-12 bg-gradient-to-br from-primary/10 to-accent/10 border-none shadow-soft">
           <div className="flex flex-col md:flex-row gap-8 items-center">
-            <div className="flex-1">
+            <div className="min-w-0 flex-1">
               <h3 className="font-heading text-2xl md:text-3xl font-bold mb-4 text-foreground">
                 A História da Tia Lidi
               </h3>
@@ -66,7 +66,7 @@ export const About = () => {
                 criança receba o suporte necessário em seu desenvolvimento cognitivo, emocional e social.
               </p>
             </div>
-            <div className="w-full md:w-80 h-80 rounded-2xl overflow-hidden shadow-lg">
+            <div className="w-full md:w-80 md:shrink-0 h-64 sm:h-80 rounded-2xl overflow-hidden shadow-lg">
               <img 
                 src={tiaLidiHistoria} 
                 alt="Lidiane Santos - Tia Lidi"

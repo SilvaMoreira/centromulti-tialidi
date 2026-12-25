@@ -35,19 +35,19 @@ export const Header = () => {
       <div className="container mx-auto max-w-6xl px-4">
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-3 hover:opacity-80 transition-opacity">
+          <Link to="/" className="min-w-0 flex items-center gap-2 sm:gap-3 hover:opacity-80 transition-opacity">
             <img 
               src={logoNovo} 
               alt="Centro Multidisciplinar Tia Lidi" 
-              className="h-10 md:h-12 w-auto bg-white p-1.5 md:p-2 rounded-lg"
+              className="h-10 md:h-12 shrink-0 w-auto bg-white p-1.5 md:p-2 rounded-lg"
             />
-            <span className="font-heading text-sm sm:text-lg md:text-2xl font-semibold text-foreground leading-tight">
+            <span className="font-heading text-xs min-[360px]:text-sm sm:text-lg lg:text-xl font-semibold text-foreground leading-tight">
               Centro Multidisciplinar<br />Tia Lidi
             </span>
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center gap-8">
+          <nav className="hidden lg:flex items-center gap-5">
             {navLinks.map((link) => (
               link.href.startsWith('/') && !link.href.includes('#') ? (
                 <Link
@@ -70,7 +70,7 @@ export const Header = () => {
           </nav>
 
           {/* CTA Button */}
-          <div className="hidden md:block">
+          <div className="hidden lg:block">
             <button
               onClick={openWhatsApp}
               className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold px-5 py-2.5 rounded-xl shadow-md transition-all hover:scale-105"
@@ -83,7 +83,7 @@ export const Header = () => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="md:hidden p-2 hover:bg-accent rounded-lg transition-colors"
+            className="lg:hidden shrink-0 p-2 hover:bg-accent rounded-lg transition-colors"
             aria-label="Toggle menu"
           >
             <Menu className="w-6 h-6" />
@@ -92,7 +92,7 @@ export const Header = () => {
 
         {/* Mobile Menu */}
         {isMenuOpen && (
-          <div className="md:hidden py-4 border-t border-border animate-fade-in">
+          <div className="lg:hidden max-h-[calc(100dvh-5rem)] overflow-y-auto py-4 border-t border-border animate-fade-in">
             <nav className="flex flex-col gap-4">
               {navLinks.map((link) => (
                 link.href.startsWith('/') && !link.href.includes('#') ? (

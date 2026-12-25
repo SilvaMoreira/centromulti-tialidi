@@ -33,18 +33,18 @@ export const Professionals = () => {
   ];
 
   return (
-    <section id="profissionais" className="py-24 px-4 bg-gradient-subtle">
-      <div className="container mx-auto max-w-6xl">
-        <div className="text-center mb-16 animate-fade-in">
-          <h2 className="font-heading text-3xl md:text-5xl font-bold mb-4 text-foreground">
+    <section id="profissionais" className="py-12 md:py-24 px-4 bg-gradient-subtle">
+      <div className="container mx-auto max-w-6xl px-0">
+        <div className="text-center mb-8 md:mb-16 animate-fade-in">
+          <h2 className="font-heading text-2xl sm:text-3xl md:text-5xl font-bold mb-4 text-foreground">
             Nossa Equipe
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
             Profissionais experientes e dedicados ao desenvolvimento infantil
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <div className="grid lg:grid-cols-3 gap-6 md:gap-8 max-w-6xl mx-auto">
           {professionals.map((professional, index) => (
             <Card 
               key={index}
@@ -85,13 +85,13 @@ export const Professionals = () => {
 
                 <div className="pt-4 border-t border-border space-y-2">
                   {professional.credentials.map((credential, idx) => (
-                    <div key={idx} className="flex items-center gap-2 text-xs text-muted-foreground">
+                    <div key={idx} className="flex items-start gap-2 text-xs text-muted-foreground">
                       {idx === 0 ? (
-                        <Award className="w-4 h-4 text-primary" />
+                        <Award className="w-4 h-4 shrink-0 text-primary" />
                       ) : (
-                        <GraduationCap className="w-4 h-4 text-primary" />
+                        <GraduationCap className="w-4 h-4 shrink-0 text-primary" />
                       )}
-                      <span>{credential}</span>
+                      <span className="min-w-0 leading-relaxed">{credential}</span>
                     </div>
                   ))}
                 </div>
@@ -100,7 +100,7 @@ export const Professionals = () => {
           ))}
         </div>
 
-        <div className="mt-16 text-center">
+        <div className="mt-8 md:mt-16 text-center">
           <Card className="inline-block p-6 bg-gradient-to-r from-primary/10 to-accent/10 border-none">
             <p className="text-muted-foreground">
               💼 Todos os nossos profissionais são registrados e possuem ampla experiência em atendimento infantil

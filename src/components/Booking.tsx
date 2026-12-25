@@ -16,7 +16,7 @@ export const Booking = () => {
 
   return (
     <section id="agendamento" className="py-14 md:py-24 px-4 bg-gradient-subtle">
-      <div className="container mx-auto max-w-3xl text-center">
+      <div className="container mx-auto max-w-3xl px-0 text-center">
         <h2 className="font-heading text-2xl sm:text-3xl md:text-5xl font-bold mb-4 text-foreground">
           Vamos cuidar do desenvolvimento do seu filho juntos? 💛
         </h2>
@@ -26,9 +26,9 @@ export const Booking = () => {
 
         <button
           onClick={openWhatsApp}
-          className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#1ebe5d] active:bg-[#19a84f] text-white text-lg sm:text-xl md:text-2xl font-bold px-6 sm:px-12 py-5 md:py-6 rounded-2xl shadow-lg hover:shadow-xl transition-all sm:hover:scale-105"
+          className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#1ebe5d] active:bg-[#19a84f] text-white text-base sm:text-xl md:text-2xl font-bold px-6 sm:px-12 py-5 md:py-6 rounded-2xl shadow-lg hover:shadow-xl transition-all sm:hover:scale-105"
         >
-          <MessageCircle className="w-7 h-7 md:w-8 md:h-8" />
+          <MessageCircle className="w-6 h-6 md:w-8 md:h-8 shrink-0" />
           Agendar pelo WhatsApp
         </button>
 

@@ -5,7 +5,7 @@ import logoNovo from "@/assets/logo-novo.png";
 export const Footer = () => {
   return (
     <footer className="bg-foreground text-background py-12 px-4">
-      <div className="container mx-auto max-w-6xl">
+      <div className="container mx-auto max-w-6xl px-0">
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           {/* Brand */}
           <div>
@@ -78,14 +78,14 @@ export const Footer = () => {
                 <Mail className="w-5 h-5" />
               </a>
             </div>
-            <p className="text-background/60 text-xs mt-6">
+            <p className="text-background/60 text-xs break-words mt-6">
               (79) 93300-5359<br />
               tialidipsicopedagoga@gmail.com
             </p>
           </div>
         </div>
 
-        <div className="border-t border-background/20 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-background/60">
+        <div className="border-t border-background/20 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left text-sm text-background/60">
           <p>
             © {new Date().getFullYear()} Centro Multidisciplinar Tia Lidi. Todos os direitos reservados.
           </p>

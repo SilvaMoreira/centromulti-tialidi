@@ -24,22 +24,22 @@ export const Testimonials = () => {
   ];
 
   return (
-    <section className="py-24 px-4 bg-background">
-      <div className="container mx-auto max-w-6xl">
-        <div className="text-center mb-16 animate-fade-in">
-          <h2 className="font-heading text-3xl md:text-5xl font-bold mb-4 text-foreground">
+    <section className="py-12 md:py-24 px-4 bg-background">
+      <div className="container mx-auto max-w-6xl px-0">
+        <div className="text-center mb-8 md:mb-16 animate-fade-in">
+          <h2 className="font-heading text-2xl sm:text-3xl md:text-5xl font-bold mb-4 text-foreground">
             O que dizem as famílias
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
             Depoimentos reais de pais e responsáveis que confiam no nosso trabalho
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid lg:grid-cols-3 gap-6 md:gap-8">
           {testimonials.map((testimonial, index) => (
             <Card 
               key={index}
-              className="relative p-8 bg-card border-none shadow-soft hover:shadow-lg transition-smooth animate-slide-up"
+              className="relative p-5 sm:p-8 bg-card border-none shadow-soft hover:shadow-lg transition-smooth animate-slide-up"
               style={{ animationDelay: `${index * 100}ms` }}
             >
               <Quote className="absolute top-6 right-6 w-8 h-8 text-primary/20" />
@@ -66,21 +66,19 @@ export const Testimonials = () => {
           ))}
         </div>
 
-        <div className="mt-16 text-center">
-          <div className="inline-flex items-center gap-8 px-8 py-4 bg-gradient-to-r from-primary/10 via-accent/10 to-secondary/10 rounded-2xl">
+        <div className="mt-8 md:mt-16 text-center">
+          <div className="grid grid-cols-3 items-start gap-2 sm:gap-8 w-full max-w-xl mx-auto px-3 sm:px-8 py-4 bg-gradient-to-r from-primary/10 via-accent/10 to-secondary/10 rounded-2xl">
             <div className="text-center">
-              <div className="font-heading text-3xl font-bold text-foreground">4.9</div>
-              <div className="text-sm text-muted-foreground">Avaliação média</div>
+              <div className="font-heading text-2xl sm:text-3xl font-bold text-foreground">4.9</div>
+              <div className="text-xs sm:text-sm text-muted-foreground">Avaliação média</div>
             </div>
-            <div className="w-px h-12 bg-border"></div>
             <div className="text-center">
-              <div className="font-heading text-3xl font-bold text-foreground">500+</div>
-              <div className="text-sm text-muted-foreground">Famílias atendidas</div>
+              <div className="font-heading text-2xl sm:text-3xl font-bold text-foreground">500+</div>
+              <div className="text-xs sm:text-sm text-muted-foreground">Famílias atendidas</div>
             </div>
-            <div className="w-px h-12 bg-border"></div>
             <div className="text-center">
-              <div className="font-heading text-3xl font-bold text-foreground">98%</div>
-              <div className="text-sm text-muted-foreground">Satisfação</div>
+              <div className="font-heading text-2xl sm:text-3xl font-bold text-foreground">98%</div>
+              <div className="text-xs sm:text-sm text-muted-foreground">Satisfação</div>
             </div>
           </div>
         </div>
